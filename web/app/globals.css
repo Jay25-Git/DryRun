@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
+
+/* The current step's line in Monaco. */
+.dryrun-current-line {
+  background-color: rgba(251, 191, 36, 0.12);
+}
+
+.dryrun-current-line-gutter {
+  background-color: #fbbf24;
+  width: 3px !important;
+  margin-left: 3px;
+}

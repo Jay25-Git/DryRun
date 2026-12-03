@@ -1,0 +1,321 @@
+{
+  "language": "python",
+  "source": "def binary_search(a, target):\n    lo, hi = 0, len(a) - 1\n    while lo <= hi:\n        mid = (lo + hi) // 2\n        if a[mid] == target:\n            return mid\n        elif a[mid] < target:\n            lo = mid + 1\n        else:\n            hi = mid - 1\n    return -1\n\narr = [1, 3, 5, 7, 9, 11, 13]\nprint(binary_search(arr, 11))\n",
+  "input": "",
+  "steps": [
+    {
+      "event": "line",
+      "line": 1,
+      "depth": 0,
+      "locals": {},
+      "i": 0
+    },
+    {
+      "event": "line",
+      "line": 13,
+      "depth": 0,
+      "locals": {},
+      "i": 1
+    },
+    {
+      "event": "line",
+      "line": 14,
+      "depth": 0,
+      "locals": {
+        "arr": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        }
+      },
+      "i": 2
+    },
+    {
+      "event": "call",
+      "line": 1,
+      "func": "binary_search",
+      "depth": 0,
+      "args": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11
+      },
+      "i": 3
+    },
+    {
+      "event": "line",
+      "line": 2,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11
+      },
+      "i": 4
+    },
+    {
+      "event": "line",
+      "line": 3,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 0,
+        "hi": 6
+      },
+      "i": 5
+    },
+    {
+      "event": "line",
+      "line": 4,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 0,
+        "hi": 6
+      },
+      "i": 6
+    },
+    {
+      "event": "line",
+      "line": 5,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 0,
+        "hi": 6,
+        "mid": 3
+      },
+      "i": 7
+    },
+    {
+      "event": "line",
+      "line": 7,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 0,
+        "hi": 6,
+        "mid": 3
+      },
+      "i": 8
+    },
+    {
+      "event": "line",
+      "line": 8,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 0,
+        "hi": 6,
+        "mid": 3
+      },
+      "i": 9
+    },
+    {
+      "event": "line",
+      "line": 3,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 4,
+        "hi": 6,
+        "mid": 3
+      },
+      "i": 10
+    },
+    {
+      "event": "line",
+      "line": 4,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 4,
+        "hi": 6,
+        "mid": 3
+      },
+      "i": 11
+    },
+    {
+      "event": "line",
+      "line": 5,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 4,
+        "hi": 6,
+        "mid": 5
+      },
+      "i": 12
+    },
+    {
+      "event": "line",
+      "line": 6,
+      "depth": 0,
+      "locals": {
+        "a": {
+          "type": "array",
+          "value": [
+            1,
+            3,
+            5,
+            7,
+            9,
+            11,
+            13
+          ]
+        },
+        "target": 11,
+        "lo": 4,
+        "hi": 6,
+        "mid": 5
+      },
+      "i": 13
+    },
+    {
+      "event": "return",
+      "line": 6,
+      "func": "binary_search",
+      "depth": 0,
+      "value": 5,
+      "i": 14
+    },
+    {
+      "event": "stdout",
+      "text": "5",
+      "i": 15
+    },
+    {
+      "event": "stdout",
+      "text": "\n",
+      "i": 16
+    }
+  ],
+  "result": {
+    "status": "ok",
+    "stdout": "5\n",
+    "truncated": false
+  }
+}
